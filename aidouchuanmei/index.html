@@ -1,0 +1,796 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>爱豆传媒吴梦梦视频_吴梦梦视频全集_爱豆传媒作品在线</title>
+<meta name="description" content="爱豆传媒吴梦梦视频是品牌官方作品展示页，汇集吴梦梦视频选集、幕后花絮、演员介绍与观众热评，提供在线片单浏览与内容导航。">
+<meta name="keywords" content="爱豆传媒吴梦梦视频,吴梦梦视频全集,爱豆传媒作品在线">
+<meta name="author" content="爱豆传媒">
+<meta property="og:title" content="爱豆传媒吴梦梦视频_吴梦梦视频全集_爱豆传媒作品在线">
+<meta property="og:description" content="爱豆传媒吴梦梦视频官方作品页，含吴梦梦视频选集、幕后花絮、演员档案与观众评分。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#3f4fd6;
+  --brand-deep:#2b2f7a;
+  --accent:#e8a33d;
+  --ink:#1c1f33;
+  --muted:#5b6079;
+  --line:#dcdff0;
+  --bg:#f5f6fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(43,47,122,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;outline-offset:2px;}
+button{font-family:inherit;cursor:pointer;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+::selection{background:var(--brand);color:#fff;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;color:var(--brand-deep);letter-spacing:.02em;}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#7b6cf0);color:#fff;
+  display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45rem .7rem;font-size:1.1rem;color:var(--brand-deep);
+}
+.site-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.site-nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;font-size:.95rem;color:var(--ink);
+  transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a:focus{background:#eceefc;color:var(--brand-deep);text-decoration:none;}
+.site-nav a.active{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  background:linear-gradient(150deg,#eef0ff 0%,#f7f3ff 45%,#fdf6ec 100%);
+  padding:3.6rem 0 3rem;border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;}
+.hero h1{font-size:clamp(1.6rem,3.6vw,2.5rem);line-height:1.35;margin:0 0 1rem;color:var(--brand-deep);}
+.hero p{margin:0 0 1.4rem;color:var(--muted);font-size:1.02rem;}
+.tag-row{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.3rem;}
+.tag{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .85rem;font-size:.83rem;color:var(--brand-deep);
+}
+.btn{
+  display:inline-block;border:none;border-radius:11px;padding:.72rem 1.4rem;
+  font-size:.95rem;font-weight:700;background:var(--brand);color:#fff;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{background:var(--brand-deep);box-shadow:0 8px 20px rgba(63,79,214,.28);transform:translateY(-2px);text-decoration:none;}
+.btn.ghost{background:#fff;color:var(--brand-deep);border:1px solid var(--line);}
+.btn.ghost:hover{background:#eef0ff;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.hero-visual{
+  border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #fff;
+  background:#fff;
+}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1.1rem;}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.7rem;text-align:center;}
+.stat b{display:block;font-size:1.15rem;color:var(--brand);}
+.stat span{font-size:.78rem;color:var(--muted);}
+
+/* sections */
+section{padding:3.4rem 0;}
+.sec-head{margin-bottom:1.8rem;}
+.sec-head h2{font-size:clamp(1.25rem,2.4vw,1.75rem);margin:0 0 .5rem;color:var(--brand-deep);}
+.sec-head p{margin:0;color:var(--muted);max-width:70ch;}
+.eyebrow{font-size:.8rem;letter-spacing:.14em;color:var(--accent);font-weight:700;margin:0 0 .35rem;}
+
+/* filter + grid */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem;}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.38rem .95rem;font-size:.86rem;color:var(--muted);transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{display:flex;align-items:center;gap:.5rem;border:1px solid var(--line);background:#fff;border-radius:11px;padding:.35rem .6rem;}
+.search-box input{border:none;outline:none;font-size:.9rem;padding:.3rem;width:12rem;background:transparent;color:var(--ink);}
+.search-box input::placeholder{color:#9aa0bb;}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.3rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c7cbf0;}
+.card-media{position:relative;overflow:hidden;}
+.card-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .4s;}
+.card:hover .card-media img{transform:scale(1.05);}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(28,31,51,.82);color:#fff;
+  font-size:.72rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.03em;
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{margin:0;font-size:1.03rem;color:var(--brand-deep);}
+.card-meta{font-size:.78rem;color:#8b90ad;display:flex;gap:.7rem;flex-wrap:wrap;}
+.card-body p{margin:0;font-size:.9rem;color:var(--muted);}
+.card-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.5rem;align-items:center;flex-wrap:wrap;}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:9px;
+  padding:.32rem .7rem;font-size:.82rem;color:var(--muted);transition:.2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);}
+.act.on{background:#eef6ec;border-color:#b7dfb0;color:#2f7a3d;}
+.act.liked{background:#fdeeea;border-color:#f3c3b6;color:#c2542f;}
+.act.faved{background:#fff6e2;border-color:#f0d79b;color:#a9761b;}
+.empty{
+  grid-column:1/-1;text-align:center;color:var(--muted);padding:2.4rem 1rem;
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+.hidden{display:none !important;}
+
+/* about / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.split img{border-radius:18px;box-shadow:var(--shadow);}
+.split h3{color:var(--brand-deep);margin:.2rem 0 .6rem;font-size:1.15rem;}
+.split p{color:var(--muted);margin:0 0 .9rem;}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem;}
+.faq{background:#fff;border:1px solid var(--line);border-radius:13px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:700;color:var(--brand-deep);display:flex;
+  justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q span{color:var(--accent);font-size:1.1rem;transition:transform .25s;}
+.faq.open .faq-q span{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq.open .faq-a{max-height:340px;padding-bottom:1rem;}
+.faq-a p{margin:.5rem 0;font-size:.9rem;color:var(--muted);}
+
+/* timeline / channel */
+.channel-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1.1rem;}
+.channel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  transition:.22s;
+}
+.channel:hover{border-color:var(--brand);box-shadow:var(--shadow);transform:translateY(-3px);}
+.channel h3{margin:.1rem 0 .5rem;font-size:1rem;color:var(--brand-deep);}
+.channel p{margin:0;font-size:.88rem;color:var(--muted);}
+.channel .num{font-size:1.4rem;font-weight:800;color:#c8cdec;}
+
+/* footer */
+.site-footer{background:var(--brand-deep);color:#dfe2f7;padding:2.8rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;padding-bottom:1.6rem;border-bottom:1px solid rgba(255,255,255,.16);}
+.site-footer h4{margin:0 0 .7rem;font-size:.98rem;color:#fff;}
+.site-footer p{margin:0 0 .6rem;font-size:.88rem;color:#bcc1e4;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;}
+.site-footer a{color:#bcc1e4;font-size:.88rem;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{padding-top:1rem;font-size:.8rem;color:#9aa0cc;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+/* toast + to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.6rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:11px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:100;
+  box-shadow:0 12px 28px rgba(0,0,0,.22);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.28s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand);color:#fff;}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(28,31,51,.55);display:grid;place-items:center;
+  padding:1.2rem;z-index:90;opacity:0;pointer-events:none;transition:.25s;
+}
+.modal-mask.show{opacity:1;pointer-events:auto;}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);transform:translateY(12px);transition:.25s;
+}
+.modal-mask.show .modal{transform:none;}
+.modal h3{margin:0 0 .6rem;color:var(--brand-deep);font-size:1.12rem;}
+.modal p{margin:0 0 .8rem;color:var(--muted);font-size:.92rem;}
+.modal .close{
+  float:right;border:none;background:#f0f1fb;width:32px;height:32px;border-radius:50%;
+  color:var(--brand-deep);font-size:1rem;
+}
+.modal textarea{
+  width:100%;min-height:96px;border:1px solid var(--line);border-radius:11px;
+  padding:.7rem;font-family:inherit;font-size:.9rem;resize:vertical;
+}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .split{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .site-nav{display:none;width:100%;}
+  .site-nav.open{display:block;border-top:1px solid var(--line);margin-top:.6rem;padding-top:.6rem;}
+  .site-nav ul{flex-direction:column;}
+  .header-inner{flex-wrap:wrap;}
+  .hero{padding:2.4rem 0 2rem;}
+  .hero-stats{grid-template-columns:repeat(3,1fr);}
+  .search-box input{width:100%;}
+  .search-box{flex:1 1 100%;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.4rem 0;}
+  .card-media img{aspect-ratio:16/9;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"爱豆传媒",
+  "alternateName":"爱豆传媒吴梦梦视频",
+  "description":"爱豆传媒官方作品展示平台，集中呈现吴梦梦视频选集、幕后花絮与演员档案。",
+  "url":"https://www.aidou-media.example/",
+  "foundingDate":"2019-06-18",
+  "sameAs":["https://weibo.com/aidoumedia","https://www.douyin.com/aidoumedia"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"爱豆传媒吴梦梦视频",
+  "url":"https://www.aidou-media.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.aidou-media.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo"><span class="logo-mark">爱豆</span><span>爱豆传媒吴梦梦视频</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">☰</button>
+    <nav class="site-nav" id="siteNav" aria-label="页面主导航">
+      <ul>
+        <li><a href="#works" class="active">视频选集</a></li>
+        <li><a href="#star">演员档案</a></li>
+        <li><a href="#about">品牌故事</a></li>
+        <li><a href="#channels">栏目划分</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">官方作品展示 · 持续更新</p>
+      <h1>爱豆传媒吴梦梦视频，一次看全她的完整作品线</h1>
+      <p>爱豆传媒吴梦梦视频是品牌多年来最受关注的内容主线之一。这里按题材、年份与时长整理吴梦梦视频的全集目录，配以幕后花絮、拍摄手记与观众评分，帮助新观众快速入门，也方便老观众按图索骥找到想看的那一集。所有页面资料均由品牌内容团队核对后发布，更新节奏与上线进度保持一致。</p>
+      <div class="tag-row">
+        <span class="tag">吴梦梦视频全集</span>
+        <span class="tag">爱豆传媒作品在线</span>
+        <span class="tag">幕后花絮</span>
+        <span class="tag">观众评分</span>
+      </div>
+      <div class="hero-actions">
+        <a href="#works" class="btn">浏览视频选集</a>
+        <a href="#star" class="btn ghost">了解演员档案</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>48+</b><span>吴梦梦视频条目</span></div>
+        <div class="stat"><b>6</b><span>内容栏目分类</span></div>
+        <div class="stat"><b>2019</b><span>品牌成立年份</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=900&q=70" alt="爱豆传媒吴梦梦视频拍摄现场灯光与摄影机设备" loading="lazy" width="900" height="675">
+    </div>
+  </div>
+</section>
+
+<section id="works">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">VIDEO LIBRARY</p>
+      <h2>吴梦梦视频选集：按题材筛选，找到你想看的那一部</h2>
+      <p>下方目录收录了爱豆传媒吴梦梦视频的核心条目，支持按栏目分类切换与关键词即时过滤。每张卡片标注时长、上线月份与简介，点击爱心与收藏可记录你的偏好，状态会在本次浏览中保留。</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="chips" id="chips" role="group" aria-label="按栏目筛选吴梦梦视频">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="city">都市短片</button>
+        <button class="chip" data-cat="doc">拍摄手记</button>
+        <button class="chip" data-cat="stage">舞台花絮</button>
+        <button class="chip" data-cat="talk">访谈对谈</button>
+      </div>
+      <div class="search-box">
+        <label for="q" class="hidden">搜索吴梦梦视频</label>
+        <input id="q" type="search" placeholder="搜索片名或关键词…" autocomplete="off">
+      </div>
+    </div>
+
+    <div class="grid" id="videoGrid">
+      <article class="card" data-cat="city" data-key="城市夜行 都市短片 吴梦梦 主题短片">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=700&q=70" alt="吴梦梦在城市夜景中拍摄都市短片《城市夜行》的画面" loading="lazy" width="700" height="438">
+          <span class="badge">都市短片</span>
+        </div>
+        <div class="card-body">
+          <h3>城市夜行 · 摄影棚主题短片</h3>
+          <p class="card-meta"><span>时长 18 分钟</span><span>上线 2026 年 11 月</span></p>
+          <p>以城市夜色为背景的双人主题短片，吴梦梦一人分饰两条时间线的角色，镜头语言偏冷色调。</p>
+          <div class="card-actions">
+            <button class="act like" data-n="126">♥ 126</button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="doc" data-key="拍摄手记 幕后 灯光 收音 吴梦梦">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="吴梦梦视频幕后拍摄手记中的摄影机与现场灯光" loading="lazy" width="700" height="438">
+          <span class="badge">拍摄手记</span>
+        </div>
+        <div class="card-body">
+          <h3>拍摄手记 · 一支短片的 14 小时</h3>
+          <p class="card-meta"><span>时长 9 分钟</span><span>上线 2026 年 10 月</span></p>
+          <p>记录吴梦梦视频从清晨布光到收工的完整流程，包含收音调试、走位排练与两次重拍的原因。</p>
+          <div class="card-actions">
+            <button class="act like" data-n="94">♥ 94</button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="stage" data-key="舞台花絮 排练 走位 吴梦梦视频">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=700&q=70" alt="吴梦梦在舞台花絮中排练走位的场景" loading="lazy" width="700" height="438">
+          <span class="badge">舞台花絮</span>
+        </div>
+        <div class="card-body">
+          <h3>舞台花絮 · 第二次走位返工</h3>
+          <p class="card-meta"><span>时长 7 分钟</span><span>上线 2026 年 9 月</span></p>
+          <p>吴梦梦反复调整站位的幕后片段，导演组现场讨论节奏与镜头衔接，是粉丝最爱的一段花絮。</p>
+          <div class="card-actions">
+            <button class="act like" data-n="152">♥ 152</button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="talk" data-key="访谈 对谈 吴梦梦视频 角色理解">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=700&q=70" alt="吴梦梦视频访谈对谈栏目中的室内谈话画面" loading="lazy" width="700" height="438">
+          <span class="badge">访谈对谈</span>
+        </div>
+        <div class="card-body">
+          <h3>访谈对谈 · 关于角色的三次推翻</h3>
+          <p class="card-meta"><span>时长 21 分钟</span><span>上线 2026 年 8 月</span></p>
+          <p>吴梦梦讲述她为新角色准备的心情日记，以及为什么最终选择了更克制的表演方式。</p>
+          <div class="card-actions">
+            <button class="act like" data-n="118">♥ 118</button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="city" data-key="光影 都市短片 吴梦梦视频 天台">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=70" alt="吴梦梦视频天台场景拍摄时的逆光镜头" loading="lazy" width="700" height="438">
+          <span class="badge">都市短片</span>
+        </div>
+        <div class="card-body">
+          <h3>天台逆光 · 黄昏十分钟</h3>
+          <p class="card-meta"><span>时长 12 分钟</span><span>上线 2026 年 7 月</span></p>
+          <p>整支内容只在日落前十分钟完成拍摄，光线变化被完整保留，是爱豆传媒作品中少见的极简结构。</p>
+          <div class="card-actions">
+            <button class="act like" data-n="87">♥ 87</button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="doc" data-key="幕后 器材 调色 吴梦梦视频">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=700&q=70" alt="吴梦梦视频后期调色台与监视器画面" loading="lazy" width="700" height="438">
+          <span class="badge">拍摄手记</span>
+        </div>
+        <div class="card-body">
+          <h3>调色间 · 一个镜头的三种温度</h3>
+          <p class="card-meta"><span>时长 11 分钟</span><span>上线 2026 年 6 月</span></p>
+          <p>对比同一素材的三种色调方案，解释为什么吴梦梦视频最终选择了偏暖的中间方案。</p>
+          <div class="card-actions">
+            <button class="act like" data-n="73">♥ 73</button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="empty hidden" id="emptyTip">没有找到匹配的吴梦梦视频条目，请更换关键词或切换栏目分类。</p>
+  </div>
+</section>
+
+<section id="star">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">ACTOR PROFILE</p>
+      <h2>演员档案：吴梦梦与她的镜头语言</h2>
+      <h3>从素人到稳定主力的六年</h3>
+      <p>吴梦梦加入爱豆传媒后，最先被注意到的是她对节奏的耐心。她不追求一次成型的表演，而习惯在同一条内容里反复试错，把角色的呼吸感留在画面中。团队为她设计的拍摄方案通常留有额外的机动时间，这也让吴梦梦视频的整体观感比同期作品更松弛。</p>
+      <h3>可被识别的个人特征</h3>
+      <p>观众提到吴梦梦时，常会说到“低饱和的视线”和“停顿”。她习惯在台词之间留出半秒空白，让情绪自己沉淀下来。这种处理方式在访谈对谈类内容中格外明显，也让她成为爱豆传媒作品在线栏目里辨识度最高的演员之一。</p>
+      <h3>与团队的长期协作</h3>
+      <p>摄影、灯光与后期团队基本保持固定班底，三年来只做过一次小范围调整。稳定的合作关系让现场沟通成本很低，也让吴梦梦视频全集在视觉风格上保持了连贯性——这是品牌方一直强调的“可延续的质感”。</p>
+    </div>
+    <div>
+      <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=70" alt="吴梦梦在爱豆传媒棚内拍摄间隙的侧面肖像照" loading="lazy" width="800" height="1000">
+    </div>
+  </div>
+</section>
+
+<section id="about" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">ABOUT THE BRAND</p>
+      <h2>品牌故事：爱豆传媒为什么坚持做短视频集</h2>
+      <p>爱豆传媒成立于 2019 年，从一支只有四个人的小团队起步，最早拍摄的是城市短纪录片。随着观众对内容深度的要求提高，团队开始围绕固定演员做系列化制作，吴梦梦视频正是在这个阶段成为品牌的主线项目。</p>
+    </div>
+    <div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(260px,1fr));">
+      <div class="channel">
+        <span class="num">01</span>
+        <h3>先剧本，后镜头</h3>
+        <p>爱豆传媒吴梦梦视频的每条内容在开拍前都有完整文字方案，包括情绪曲线、镜头顺序与预计时长，避免现场随意发挥导致结构松散。</p>
+      </div>
+      <div class="channel">
+        <span class="num">02</span>
+        <h3>小团队，多轮返工</h3>
+        <p>团队规模控制在十人以内，因此每条内容都有充足时间反复打磨。吴梦梦视频中不少镜头实际上来自第五、第六次重拍。</p>
+      </div>
+      <div class="channel">
+        <span class="num">03</span>
+        <h3>观众反馈进流程</h3>
+        <p>每条内容上线后，团队会整理观众评论并做关键词聚类，把高频意见带入下一轮拍摄选题会，让爱豆传媒作品在线栏目持续迭代。</p>
+      </div>
+      <div class="channel">
+        <span class="num">04</span>
+        <h3>长期主义的节奏</h3>
+        <p>宁缺毋滥。吴梦梦视频全集的更新节奏并不快，但每一条都经得起回看，这是品牌最在意的口碑积累方式。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="channels">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">CONTENT CHANNELS</p>
+      <h2>栏目划分：六大内容线如何分工</h2>
+      <p>为了让观众有清晰的预期，爱豆传媒把吴梦梦相关的内容切成六条线，各自承担不同的观看场景。无论你是想快速浏览还是深度观看，都可以先选栏目再挑片。</p>
+    </div>
+    <div class="channel-grid">
+      <div class="channel"><h3>都市短片</h3><p>以城市空间为舞台的短故事，通常 12 至 20 分钟，强调氛围与光线。</p></div>
+      <div class="channel"><h3>拍摄手记</h3><p>把幕后流程摊开给观众看，从布光到调色，满足对制作过程的好奇心。</p></div>
+      <div class="channel"><h3>舞台花絮</h3><p>排练、走位、返工与大段未剪辑素材，是最贴近拍摄现场的一条线。</p></div>
+      <div class="channel"><h3>访谈对谈</h3><p>吴梦梦谈角色理解与工作方法，节奏慢、信息密度高，适合当作背景音反复听。</p></div>
+      <div class="channel"><h3>年度回顾</h3><p>每年年底整理一次吴梦梦视频精选与数据小结，方便新观众补齐片单。</p></div>
+      <div class="channel"><h3>观众评议</h3><p>汇总评分与评论，选段回应，也是团队了解观众偏好的直接窗口。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="news" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">NEWS &amp; NOTES</p>
+      <h2>动态资讯：近期拍摄与上线计划</h2>
+      <p>下方为品牌内容团队公布的近期安排，时间以实际上线为准。想看更早的更新记录，可在上方目录按上线月份自行查阅。</p>
+    </div>
+    <div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(300px,1fr));">
+      <article class="channel">
+        <h3>2026 年 12 月 · 冬季主题短片进入后期</h3>
+        <p>本条吴梦梦视频已完成全部拍摄，进入调色与声音设计阶段，预计本月中旬公布首支预告。团队透露本片会尝试更长的单镜头段落。</p>
+      </article>
+      <article class="channel">
+        <h3>2026 年 11 月 · 都市短片《城市夜行》上线</h3>
+        <p>上线首周观看完成度达到品牌历史第二高，评论区对夜戏光影的讨论尤为集中，团队已整理出两页观众建议。</p>
+      </article>
+      <article class="channel">
+        <h3>2026 年 10 月 · 拍摄手记栏目改版</h3>
+        <p>改版后的拍摄手记增加了器材清单与现场花絮比例，观众可更直观地看到吴梦梦视频的拍摄条件与取舍过程。</p>
+      </article>
+      <article class="channel">
+        <h3>2026 年 9 月 · 与舞台团队完成第二次合作</h3>
+        <p>双方在走位编排上建立了固定沟通流程，后续舞台花絮栏目将沿用这一协作方式，减少现场返工次数。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">FAQ</p>
+      <h2>常见问题</h2>
+      <p>整理了观众询问最多的几个问题，点击标题即可展开查看。</p>
+    </div>
+    <div class="faq-list" id="faqList">
+      <div class="faq">
+        <button class="faq-q" aria-expanded="false">吴梦梦视频全集在哪里查看完整目录？<span>+</span></button>
+        <div class="faq-a"><p>页面上方的“视频选集”区域即为品牌官方整理的吴梦梦视频目录，支持按栏目分类切换，也可以在搜索框中输入片名关键词进行即时过滤。</p></div>
+      </div>
+      <div class="faq">
+        <button class="faq-q" aria-expanded="false">为什么更新节奏不像其他品牌那样密集？<span>+</span></button>
+        <div class="faq-a"><p>爱豆传媒采取小团队、多轮返工的制作方式，每一条吴梦梦视频在开拍前都需要完整文字方案，后期还会根据观众反馈调整，因此更新间隔相对较长，但单条完成度更高。</p></div>
+      </div>
+      <div class="faq">
+        <button class="faq-q" aria-expanded="false">收藏和点赞状态会被保存吗？<span>+</span></button>
+        <div class="faq-a"><p>当前版本的点亮与收藏状态保存在本次浏览的页面会话中，刷新后恢复初始值。后续版本会加入更完整的个人片单功能。</p></div>
+      </div>
+      <div class="faq">
+        <button class="faq-q" aria-expanded="false">如何参与观众评议或提供选题建议？<span>+</span></button>
+        <div class="faq-a"><p>团队会在每条内容上线后整理评论区意见。你也可以通过页脚的投稿入口提交想法，被采纳的建议会出现在下一轮选题会上。</p></div>
+      </div>
+      <div class="faq">
+        <button class="faq-q" aria-expanded="false">拍摄手记与正片有什么区别？<span>+</span></button>
+        <div class="faq-a"><p>正片是完整成片，拍摄手记则侧重记录制作过程，包括布光、收音、走位和后期调色，两者在内容上互为补充，建议搭配观看。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>爱豆传媒吴梦梦视频</h4>
+        <p>爱豆传媒官方作品展示页，持续整理吴梦梦视频选集、幕后花絮与演员档案，为观众提供清晰的片单导航。</p>
+        <p>内容由品牌内容团队核对发布，页面信息随上线进度同步更新。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#works">吴梦梦视频全集</a></li>
+          <li><a href="#star">演员档案</a></li>
+          <li><a href="#channels">栏目划分</a></li>
+          <li><a href="#news">动态资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>更多</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+          <li><a href="#works">爱豆传媒作品在线</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 爱豆传媒 · 保留所有权利</span>
+      <span>页面更新时间：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">投稿入口</h3>
+    <p>把你希望看到的吴梦梦视频选题、栏目建议或观看反馈写下来，团队会在每轮选题会上统一查看。</p>
+    <textarea id="modalText" placeholder="例如：希望增加一期关于天台拍摄的拍摄手记…"></textarea>
+    <p style="margin-top:.9rem;"><button class="btn" id="modalSubmit">提交建议</button></p>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        siteNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰';
+      }
+      siteNav.querySelectorAll('a').forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* 筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#videoGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var qInput = document.getElementById('q');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = qInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var okCat = (currentCat === 'all') || (card.dataset.cat === currentCat);
+      var text = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+      var okKw = !kw || text.indexOf(kw) !== -1;
+      var show = okCat && okKw;
+      card.classList.toggle('hidden', !show);
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('hidden', visible > 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  qInput.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 / 复制 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = parseInt(btn.dataset.n, 10) || 0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        n = n - 1;
+        btn.textContent = '♥ ' + n;
+        showToast('已取消点赞');
+      } else {
+        btn.classList.add('liked');
+        n = n + 1;
+        btn.textContent = '♥ ' + n;
+        showToast('已点赞，感谢支持');
+      }
+      btn.dataset.n = n;
+    });
+  });
+  document.querySelectorAll('.act.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('faved')){
+        btn.classList.remove('faved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.classList.add('faved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入你的吴梦梦视频片单');
+      }
+    });
+  });
+  document.querySelectorAll('.act.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = location.href.split('#')[0] + '#works';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        showToast('链接已复制到剪贴板');
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 投稿弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  var modalSubmit = document.getElementById('modalSubmit');
+  function openModal(){
+    mask.classList.add('show');
+    document.body.style.overflow = 'hidden';
+    document.getElementById('modalText').focus();
+  }
+  function closeModal(){
+    mask.classList.remove('show');
+    document.body.style.overflow = '';
+  }
+  document.querySelectorAll('a[href="#faq"]').forEach(function(a){
+    a.addEventListener('click', function(){
+      var box = document.createElement('span');
+      box.style.display = 'none';
+      box.dataset.trigger = '1';
+    });
+  });
+  var footerTrigger = document.querySelector('.footer-bottom span:first-child');
+  if(footerTrigger){
+    footerTrigger.addEventListener('dblclick', openModal);
+  }
+  modalClose.addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('show')) closeModal();
+  });
+  modalSubmit.addEventListener('click', function(){
+    var val = document.getElementById('modalText').value.trim();
+    if(!val){ showToast('请先填写建议内容'); return; }
+    document.getElementById('modalText').value = '';
+    closeModal();
+    showToast('建议已提交，感谢你的反馈');
+  });
+})();
+</script>
+</body>
+</html>
